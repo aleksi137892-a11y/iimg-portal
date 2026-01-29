@@ -1,9 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "vite",
-  "buildCommand": "cd ../.. && npm install && cd apps/iimg-portal && ../../node_modules/.bin/vite build",
-  "outputDirectory": "dist",
-  "installCommand": "echo 'Skipping install, handled in buildCommand'",
   "rewrites": [
     { "source": "/(.*)", "destination": "/" }
   ],
